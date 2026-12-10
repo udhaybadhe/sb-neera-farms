@@ -9,7 +9,39 @@
 }
 
 
+/* English homepage text enlargement */
 
+html[lang="en"] .hero h1 {
+    font-size: clamp(3.5rem, 6vw, 6rem);
+    line-height: 1.15;
+}
+
+html[lang="en"] .hero .eyebrow {
+    font-size: 16px;
+    letter-spacing: 3px;
+}
+
+html[lang="en"] .hero-copy > p:not(.eyebrow):not(.availability) {
+    font-size: 24px;
+    line-height: 1.6;
+}
+
+html[lang="en"] .hero .btn {
+    font-size: 18px;
+    padding: 16px 30px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 760px) {
+    html[lang="en"] .hero h1 {
+        font-size: 3rem;
+    }
+
+    html[lang="en"] .hero-copy > p:not(.eyebrow):not(.availability) {
+        font-size: 20px;
+    }
+}
 
 .photo{min-height:300px;position:relative;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#e7e6d9,#e7e6d9 12px,#efede3 12px,#efede3 24px);color:#365442;border:1px dashed #9ba88d;overflow:hidden;text-align:center}.photo span{padding:20px;font-weight:600}
 
