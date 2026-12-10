@@ -119,6 +119,47 @@ html[lang="en"] #gallery > .eyebrow {
   line-height: 1.4;
 }
 
+/* English banner — laptop and tablet */
+html[lang="en"] .hero h1 {
+  font-size: clamp(2rem, 4vw, 3.8rem);
+  line-height: 1.2;
+  margin: 12px 0 16px;
+}
+
+html[lang="en"] .hero-copy > p:not(.eyebrow):not(.availability) {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+html[lang="en"] .hero .btn {
+  font-size: 1rem;
+  padding: 12px 22px;
+}
+
+html[lang="en"] .hero .eyebrow {
+  font-size: clamp(16px, 1.6vw, 22px);
+  letter-spacing: 1.5px;
+}
+
+/* English banner — phone */
+@media (max-width: 760px) {
+  html[lang="en"] .hero-copy {
+    padding: 32px 5%;
+  }
+
+  html[lang="en"] .hero h1 {
+    font-size: clamp(1.8rem, 7vw, 2.8rem);
+  }
+
+  html[lang="en"] .hero .eyebrow {
+    font-size: 14px;
+  }
+
+  html[lang="en"] .hero .btn {
+    padding: 10px 20px;
+  }
+}
+
 
 html[lang="te"] .hero .photo {
     min-width: 0;
