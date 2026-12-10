@@ -107,6 +107,19 @@ html[lang="te"] .hero-copy {
     min-width: 0;
 }
 
+html[lang="te"] .hero .eyebrow {
+  font-size: clamp(20px, 2.5vw, 32px);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+html[lang="en"] #gallery > .eyebrow {
+  font-size: clamp(20px, 2.5vw, 32px);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+
 html[lang="te"] .hero .photo {
     min-width: 0;
     overflow: hidden;

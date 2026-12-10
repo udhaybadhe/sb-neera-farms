@@ -121,10 +121,11 @@ const translations={
     "en": "Your product photograph",
     "te": "మీ ఉత్పత్తి చిత్రం"
   },
-  "photo3": {
-    "en": "Collection process",
-    "te": "నీరా సేకరణ విధానం"
-  },
+
+    "photo3": {
+      "en": "Family at the farm",
+      "te": "తోటలో మా కుటుంబం"
+    },
   "photo4": {
     "en": "Eetha palm trees",
     "te": "ఈత చెట్లు"
@@ -156,7 +157,7 @@ document.querySelectorAll('[data-lang]').forEach(el=>el.addEventListener('click'
 document.querySelectorAll('[data-photo]').forEach(el=>{const i=Number(el.dataset.photo),img=new Image();img.onload=()=>{img.alt=translations['photo'+i][lang];el.replaceChildren(img);el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label',img.alt);el.addEventListener('click',()=>showPhoto(i));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showPhoto(i);}});};img.src='images/'+c.images[i];});
 document.querySelectorAll('.wa').forEach(el=>el.addEventListener('click',()=>whatsapp(copy[lang][el.dataset.message])));
 document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget),t=copy[lang];whatsapp(`${t.general}\n${t.name}: ${f.get('name')}\n${t.type}: ${translations[f.get('type')][lang]}\n${translations.quantity[lang]}: ${f.get('quantity')}\n${t.message}: ${f.get('message')}`);});
-document.getElementById('map').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.location);
+document.getElementById('map').href = 'https://maps.app.goo.gl/Jb15Fnud97PDzYs87';
 if(c.email){const a=document.createElement('a');a.href='mailto:'+c.email;a.textContent=c.email;document.getElementById('email').append(a);}
 const menu=document.getElementById('menu'),links=document.getElementById('links');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');menu.setAttribute('aria-expanded','false');}});document.getElementById('year').textContent=new Date().getFullYear();setLanguage(lang);
 
@@ -165,3 +166,5 @@ function availablePhotos(){return [...document.querySelectorAll('[data-photo] im
 function showPhoto(i){currentPhoto=i;const source=document.querySelector(`[data-photo="${i}"] img`);if(!source)return;const image=document.getElementById('viewerImage');image.src=source.src;image.alt=source.alt;document.getElementById('viewerCaption').textContent=source.alt;if(!viewer.open)viewer.showModal();}
 function movePhoto(step){const items=availablePhotos();if(items.length)showPhoto(items[(items.indexOf(currentPhoto)+step+items.length)%items.length]);}
 document.getElementById('closeViewer').onclick=()=>viewer.close();document.getElementById('prevPhoto').onclick=()=>movePhoto(-1);document.getElementById('nextPhoto').onclick=()=>movePhoto(1);viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')movePhoto(-1);if(e.key==='ArrowRight')movePhoto(1);});viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});
+
+

@@ -1,2 +1,405 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="SB Neera Farms, Eetha Neera wild date palm nectar in Nacharam, Medak, Telangana."><title>SB Neera Farms | Eetha Neera</title><link rel="stylesheet" href="style.css"><script defer src="config.js"></script><script defer src="app.js"></script></head><body><a class="skip" href="#home" data-i18n="skip">Skip to content</a><header><nav><a class="brand" href="#home">SB NEERA <small>F A R M S</small></a><button id="menu" aria-expanded="false" aria-controls="links"><span data-i18n="t0">Menu</span></button><div id="links"><a href="#about"><span data-i18n="t1">Our farm</span></a><a href="#product"><span data-i18n="t2">Eetha Neera</span></a><a href="#gallery"><span data-i18n="t3">Gallery</span></a><a href="#contact"><span data-i18n="t4">Contact</span></a></div><button class="btn wa" data-message="general"><span data-i18n="t5">WhatsApp</span></button><div class="language" role="group" aria-label="Language / భాష"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="te" aria-pressed="false" lang="te">తెలుగు</button></div></nav></header><main id="home"><section class="hero"><div class="hero-copy"><p class="eyebrow"><span data-i18n="t6">NACHARAM • TELANGANA</span></p><h1 data-content="heading"></h1><p data-content="introduction"></p><button class="btn wa" data-message="product"><span data-i18n="t7">Enquire on WhatsApp ↗</span></button><p class="availability" id="availability"
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                style="white-space: pre-line; line-height: 1.8;"></p></div><div class="photo" data-photo="0"><span>01<br><span data-i18n="photo0">Main banner photograph</span></span></div></section><div class="ribbon"><span data-i18n="r1">Wild date palm nectar</span><span data-i18n="r2">Nacharam, Telangana</span><span data-i18n="r3">Wholesale enquiries</span></div><section id="about" class="wrap split"><div class="photo" data-photo="1"><span>02<br><span data-i18n="photo1">Your farm photograph</span></span></div><article><p class="eyebrow"><span data-i18n="t8">OUR ROOTS</span></p><h2><span data-i18n="t9">From our farm</span></h2><p data-content="about"></p></article></section><section id="product" class="tint"><div class="wrap split"><article><p class="eyebrow"><span data-i18n="t10">OUR PRODUCT</span></p><h2><span data-i18n="t2">Eetha Neera</span><br><small>ఈత నీరా</small></h2><p><span data-i18n="t11">Wild date palm nectar.</span></p><p data-content="product"></p><button class="btn wa" data-message="product"><span data-i18n="t12">Product enquiry ↗</span></button></article><div class="photo" data-photo="2"><span>03<br><span data-i18n="photo2">Your product photograph</span></span></div></div></section><section id="gallery" class="wrap"><p class="eyebrow"><span data-i18n="t13">A CLOSER LOOK</span></p><h2><span data-i18n="t14">Life at SB Neera Farms</span></h2><p data-content="process"></p><div class="gallery"><div class="photo" data-photo="3"><span>04<br><span data-i18n="photo3">Collection process</span></span></div><div class="photo" data-photo="4"><span>05<br><span data-i18n="photo4">Eetha palm trees</span></span></div><div class="photo" data-photo="5"><span>06<br><span data-i18n="photo5">Farm gallery</span></span></div></div></section><section id="contact" class="contact"><div class="wrap split"><article><p class="eyebrow"><span data-i18n="t15">LET'S CONNECT</span></p><h2><span data-i18n="t16">Grow with us.</span></h2><p data-content="wholesale"></p><button class="btn wa" data-message="wholesale" data-i18n="wholesaleButton">Wholesale enquiry</button><p data-content="location"></p><p data-content="availability"></p><a id="map" target="_blank" rel="noopener noreferrer"><span data-i18n="t17">View location ↗</span></a><p id="email"></p></article><form id="enquiry"><h3><span data-i18n="t18">Send an enquiry</span></h3><label><span data-i18n="label0">Your name</span><input name="name" required maxlength="100"></label><label><span data-i18n="label1">Enquiry type</span><select name="type"><option value="t19" data-i18n="t19">Product availability</option><option value="t20" data-i18n="t20">Wholesale / distribution</option><option value="t21" data-i18n="t21">General enquiry</option></select></label><label><span data-i18n="quantity">Quantity / requirements</span><input name="quantity" maxlength="100"></label><label><span data-i18n="label2">Message</span><textarea name="message" required maxlength="1000" rows="4"></textarea></label><button class="btn" type="submit"><span data-i18n="t22">Continue to WhatsApp ↗</span></button><p class="notice" role="status" id="status"></p></form></div></section></main><footer>© <span id="year"></span> SB Neera Farms · <span data-i18n="t2">Eetha Neera</span></footer><button class="floating wa" data-message="general" aria-label="Chat on WhatsApp"><span data-i18n="t23">WhatsApp ↗</span></button><dialog id="viewer"><button id="closeViewer" type="button" data-i18n="close">Close</button><img id="viewerImage" alt=""><p id="viewerCaption"></p><div class="viewer-controls"><button id="prevPhoto" data-i18n="prev">Previous</button><button id="nextPhoto" data-i18n="next">Next</button></div></dialog></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SB Neera Farms, Eetha Neera wild date palm nectar in Nacharam, Medak, Telangana.">
+    <title>SB Neera Farms | Eetha Neera</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="config.js"></script>
+
+    <script>
+    // Supply the page text before app.js renders the selected language.
+    const farmConfig = window.SB_CONFIG;
+
+    const englishDefaults = {
+      heading: "SB Neera Farms",
+      about: "Our farm is in Nacharam village, in Telangana’s Medak district. Wild date palms line the paths through the grove.",
+      product: "Eetha Neera is the sap of the wild date palm. Contact us for pricing and availability.",
+      process: "Our family in the grove and a path through the palms at Nacharam.",
+      wholesale: "For wholesale enquiries, send us your location and the quantity you need."
+    };
+
+    for (const [field, text] of Object.entries(englishDefaults)) {
+      const current = String(farmConfig[field] || "").trim();
+      if (!current || /^\[.*\]$/.test(current)) {
+        farmConfig[field] = text;
+      }
+    }
+
+    Object.assign(farmConfig.te, {
+      heading: "ఎస్‌బీ నీరా ఫార్మ్స్",
+      introduction: "ఈత చెట్ల నుంచి సేకరించే సహజ రసం ‘ఈత నీరా’ గురించి తెలుసుకోండి.",
+      about: "మా ఈత వనం తెలంగాణలోని మెదక్ జిల్లా నాచారం గ్రామంలో ఉంది. తోటలోని బాట వెంట ఇరువైపులా ఈత చెట్లు కనిపిస్తాయి.",
+      product: "ఈత నీరా ధర, లభ్యత వివరాల కోసం వాట్సాప్‌లో మమ్మల్ని సంప్రదించండి.",
+      process: "ఈ చిత్రాల్లో మా కుటుంబాన్ని, నాచారంలోని మా ఈత వనాన్ని చూడండి.",
+      wholesale: "టోకు కొనుగోళ్ల కోసం మీ ప్రాంతం, మీకు కావాల్సిన పరిమాణం వాట్సాప్‌లో తెలియజేయండి.",
+      availability: "ప్రతిరోజూ ఉదయం 9 నుంచి సాయంత్రం 7 వరకు"
+    });
+  </script>
+
+    <script defer src="app.js"></script>
+
+    <style>
+    /* Use the same photo sizing in English and Telugu. */
+    html[lang] .photo.farm-photo {
+      position: relative;
+      display: block;
+      width: 100%;
+      min-width: 0;
+      padding: 0;
+      overflow: hidden;
+      border: 0;
+      background: #e9ecdf;
+      cursor: zoom-in;
+    }
+
+    html[lang] .photo.farm-photo img {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    html[lang] .hero .farm-photo {
+      align-self: stretch;
+      border-radius: 0;
+    }
+
+    html[lang] .hero .farm-photo img,
+    html[lang] .farm-photo[data-gallery-index="0"] img {
+      object-position: 60% center;
+    }
+
+    .hero .availability {
+      white-space: pre-line;
+      line-height: 1.8;
+    }
+
+    html[lang="te"] .hero .eyebrow,
+    html[lang] #gallery > .eyebrow {
+      font-size: clamp(20px, 2.5vw, 32px);
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    #farm-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 30px;
+    }
+
+    #farm-gallery .farm-photo {
+      min-height: 0;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      border-radius: 18px;
+    }
+
+    @media (max-width: 760px) {
+      html[lang] .hero .photo.farm-photo {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 680 / 314;
+      }
+
+      #farm-gallery {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<a class="skip" href="#home" data-i18n="skip">Skip to content</a>
+
+<header>
+    <nav>
+        <a class="brand" href="#home">
+            SB NEERA <small>F A R M S</small>
+        </a>
+
+        <button type="button" id="menu" aria-expanded="false" aria-controls="links">
+            <span data-i18n="t0">Menu</span>
+        </button>
+
+        <div id="links">
+            <a href="#about"><span data-i18n="t1">Our farm</span></a>
+            <a href="#product"><span data-i18n="t2">Eetha Neera</span></a>
+            <a href="#gallery"><span data-i18n="t3">Gallery</span></a>
+            <a href="#contact"><span data-i18n="t4">Contact</span></a>
+        </div>
+
+        <button type="button" class="btn wa" data-message="general">
+            <span data-i18n="t5">WhatsApp</span>
+        </button>
+
+        <div class="language" role="group" aria-label="Language / భాష">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="te" aria-pressed="false" lang="te">
+                తెలుగు
+            </button>
+        </div>
+    </nav>
+</header>
+
+<main id="home">
+    <section class="hero">
+        <div class="hero-copy">
+            <p class="eyebrow">
+                <span data-i18n="t6">NACHARAM • TELANGANA</span>
+            </p>
+
+            <h1 data-content="heading">SB Neera Farms</h1>
+            <p data-content="introduction"></p>
+
+            <button type="button" class="btn wa" data-message="product">
+                <span data-i18n="t7">Enquire on WhatsApp ↗</span>
+            </button>
+
+            <p class="availability" id="availability" data-content="availability"></p>
+        </div>
+
+        <button type="button" class="photo farm-photo" data-gallery-index="0">
+            <img src="images/1.jpg" alt="Our family at SB Neera Farms" fetchpriority="high">
+        </button>
+    </section>
+
+    <div class="ribbon">
+        <span data-i18n="r1">Wild date palm nectar</span>
+        <span data-i18n="r2">Nacharam, Telangana</span>
+        <span data-i18n="r3">Wholesale enquiries</span>
+    </div>
+
+    <section id="about" class="wrap split">
+        <button type="button" class="photo farm-photo" data-gallery-index="1">
+            <img src="images/2.jpg" alt="A path through the wild date palms" loading="lazy">
+        </button>
+
+        <article>
+            <p class="eyebrow"><span data-i18n="t8">OUR ROOTS</span></p>
+            <h2><span data-i18n="t9">From our farm</span></h2>
+            <p data-content="about"></p>
+        </article>
+    </section>
+
+    <section id="product" class="tint">
+        <div class="wrap split">
+            <article>
+                <p class="eyebrow"><span data-i18n="t10">OUR PRODUCT</span></p>
+
+                <h2>
+                    <span data-i18n="t2">Eetha Neera</span><br>
+                    <small lang="te">ఈత నీరా</small>
+                </h2>
+
+                <p><span data-i18n="t11">Wild date palm nectar.</span></p>
+                <p data-content="product"></p>
+
+                <button type="button" class="btn wa" data-message="product">
+                    <span data-i18n="t12">Product enquiry ↗</span>
+                </button>
+            </article>
+
+            <button type="button" class="photo farm-photo" id="product-photo">
+                <img src="images/3.jpg" alt="Palm Toddy at SB Neera Farms" loading="lazy">
+            </button>
+        </div>
+    </section>
+
+    <section id="gallery" class="wrap">
+        <p class="eyebrow"><span data-i18n="t13">A CLOSER LOOK</span></p>
+        <h2><span data-i18n="t14">Life at SB Neera Farms</span></h2>
+        <p data-content="process"></p>
+
+        <div id="farm-gallery">
+            <button type="button" class="photo farm-photo" data-gallery-index="0">
+                <img src="images/1.jpg" alt="Our family at SB Neera Farms" loading="lazy">
+            </button>
+
+            <button type="button" class="photo farm-photo" data-gallery-index="1">
+                <img src="images/2.jpg" alt="A path through the wild date palms" loading="lazy">
+            </button>
+
+            <button type="button" class="photo farm-photo" data-gallery-index="2">
+                <img src="images/3.jpg" alt="Palm Toddy at SB Neera Farms" loading="lazy">
+            </button>
+
+            <button type="button" class="photo farm-photo" data-gallery-index="3">
+                <img src="images/4.jpg" alt="Tapping Palm Wine at SB Neera Farms" loading="lazy">
+            </button>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="wrap split">
+            <article>
+                <p class="eyebrow"><span data-i18n="t15">LET'S CONNECT</span></p>
+                <h2><span data-i18n="t16">Grow with us.</span></h2>
+                <p data-content="wholesale"></p>
+
+                <button type="button" class="btn wa" data-message="wholesale"
+                        data-i18n="wholesaleButton">
+                    Wholesale enquiry
+                </button>
+
+                <p data-content="location"></p>
+                <p data-content="availability"></p>
+
+                <a id="map" target="_blank" rel="noopener noreferrer">
+                    <span data-i18n="t17">View location ↗</span>
+                </a>
+
+                <p id="email"></p>
+            </article>
+
+            <form id="enquiry">
+                <h3><span data-i18n="t18">Send an enquiry</span></h3>
+
+                <label>
+                    <span data-i18n="label0">Your name</span>
+                    <input name="name" autocomplete="name" required maxlength="100">
+                </label>
+
+                <label>
+                    <span data-i18n="label1">Enquiry type</span>
+                    <select name="type">
+                        <option value="t19" data-i18n="t19">Product availability</option>
+                        <option value="t20" data-i18n="t20">Wholesale / distribution</option>
+                        <option value="t21" data-i18n="t21">General enquiry</option>
+                    </select>
+                </label>
+
+                <label>
+                    <span data-i18n="quantity">Quantity / requirements</span>
+                    <input name="quantity" maxlength="100">
+                </label>
+
+                <label>
+                    <span data-i18n="label2">Message</span>
+                    <textarea name="message" required maxlength="1000" rows="4"></textarea>
+                </label>
+
+                <button class="btn" type="submit">
+                    <span data-i18n="t22">Continue to WhatsApp ↗</span>
+                </button>
+
+                <p class="notice" role="status" id="status"></p>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    © <span id="year"></span> SB Neera Farms ·
+    <span data-i18n="t2">Eetha Neera</span>
+</footer>
+
+<button type="button" class="floating wa" data-message="general"
+        aria-label="Chat on WhatsApp">
+    <span data-i18n="t23">WhatsApp ↗</span>
+</button>
+
+<dialog id="viewer" aria-labelledby="viewerCaption">
+    <button id="closeViewer" type="button" data-i18n="close">Close</button>
+    <img id="viewerImage" alt="">
+    <p id="viewerCaption"></p>
+
+    <div class="viewer-controls">
+        <button id="prevPhoto" type="button" data-i18n="prev">Previous</button>
+        <button id="nextPhoto" type="button" data-i18n="next">Next</button>
+    </div>
+</dialog>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const gallery = Array.from(document.querySelectorAll("#farm-gallery img"));
+      const buttons = document.querySelectorAll(".farm-photo");
+      const productButton = document.getElementById("product-photo");
+      const dialog = document.getElementById("viewer");
+      const largeImage = document.getElementById("viewerImage");
+      const caption = document.getElementById("viewerCaption");
+
+      const englishCaptions = gallery.map(image => image.alt);
+      const teluguCaptions = [
+        "మా ఈత వనంలో మా కుటుంబం",
+        "మా తోటలో ఈత చెట్ల మధ్య బాట",
+        "ఎస్‌బీ నీరా ఫార్మ్స్ — మూడో చిత్రం",
+        "ఎస్‌బీ నీరా ఫార్మ్స్ — నాలుగో చిత్రం"
+      ];
+
+      let currentIndex = 0;
+
+      function updatePhotoLabels() {
+        const telugu = document.documentElement.lang === "te";
+        const captions = telugu ? teluguCaptions : englishCaptions;
+
+        buttons.forEach(function (button) {
+          const image = button.querySelector("img");
+          if (button === productButton) {
+            image.alt = telugu
+              ? "ఎస్‌బీ నీరా ఫార్మ్స్‌లోని ఈత వనం"
+              : "Palm Toddy at SB Neera Farms";
+          } else {
+            image.alt = captions[Number(button.dataset.galleryIndex)];
+          }
+
+          button.setAttribute(
+            "aria-label",
+            telugu ? image.alt + " — పెద్దగా చూడండి" : "Enlarge: " + image.alt
+          );
+        });
+      }
+
+      function displayPhoto(image) {
+        largeImage.src = image.currentSrc || image.src;
+        largeImage.alt = image.alt;
+        caption.textContent = image.alt;
+        if (!dialog.open) dialog.showModal();
+      }
+
+      function movePhoto(step) {
+        // The product photo is separate from the four gallery photos.
+        if (currentIndex === null) {
+          currentIndex = step > 0 ? 0 : gallery.length - 1;
+        } else {
+          currentIndex = (currentIndex + step + gallery.length) % gallery.length;
+        }
+        displayPhoto(gallery[currentIndex]);
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          currentIndex = button === productButton
+            ? null
+            : Number(button.dataset.galleryIndex);
+
+          displayPhoto(button.querySelector("img"));
+        });
+      });
+
+      document.getElementById("prevPhoto").onclick = () => movePhoto(-1);
+      document.getElementById("nextPhoto").onclick = () => movePhoto(1);
+
+      dialog.addEventListener("keydown", function (event) {
+        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        movePhoto(event.key === "ArrowRight" ? 1 : -1);
+      }, true);
+
+      document.querySelectorAll("[data-lang]").forEach(function (button) {
+        button.addEventListener("click", updatePhotoLabels);
+      });
+
+      updatePhotoLabels();
+    });
+  </script>
+</body>
+</html>
